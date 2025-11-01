@@ -47,8 +47,8 @@
     "stylelint": "^16.2.1",
     "stylelint-config-standard": "^36.0.0",
     "stylelint-order": "^6.0.4",
-    "vite": "^5.1.5",
-    "vite-plugin-pwa": "^0.19.2"
+    "vite": "^7.1.12",
+    "vite-plugin-pwa": "^1.1.0"
   },
   "eslintConfig": {
     "plugins": [
